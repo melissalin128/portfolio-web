@@ -281,6 +281,22 @@ footer {
   margin-bottom: 80px; /* pushes down to separate from Skills section */
 }
 
+.recent-update {
+  margin: 56px auto 0;
+  max-width: 640px;
+  padding: 0 20px;
+  color: #94a3b8;
+  font-family: 'Prata', serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.recent-update a {
+  color: #59a9ff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .resume-btn {
   display: inline-block;
   padding: 14px 28px;
